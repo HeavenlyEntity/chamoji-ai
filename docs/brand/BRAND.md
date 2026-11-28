@@ -252,7 +252,7 @@ The CLI wears the same palette, where the terminal can show it. The face is the 
 - **The O is a hole,** and the face sits inside it. It looks left, then right, blinks and winks, one frame each. Then the sunglasses slide down over three drop frames and settle on `shades`.
 - **Where it plays:** only a bare `chamoji` on a terminal. Anywhere else the wordmark is written once, with the sunglasses on, and the short help follows it.
 - **Narrow terminals:** below 70 columns it becomes the one-line logo `( ■‿■ ) chamoji`. With the ASCII set it's `( ^_^ ) chamoji`.
-- **Where it comes from:** `pnpm logo:generate` runs `scripts/terminal-logo.mjs`, which reads Marow Block from `docs/brand/fonts/` and writes `packages/cli/src/logo-frames.ts`. The font stays local, as everywhere else (see [`fonts/README.md`](fonts/README.md)). Only the generated strings are committed. Never commit the `.ttf` or `.otf`.
+- **Where it comes from:** `pnpm logo:generate` runs `scripts/terminal-logo.mjs`, which reads Marow Block from `docs/brand/fonts/` and writes `packages/cli/src/ui/logo-frames.ts`. The font stays local, as everywhere else (see [`fonts/README.md`](fonts/README.md)). Only the generated strings are committed. Never commit the `.ttf` or `.otf`.
 
 **The one-line faces.** Every frame is 7 columns wide, so the line never jumps.
 
