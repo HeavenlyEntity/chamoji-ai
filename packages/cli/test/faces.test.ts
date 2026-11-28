@@ -6,7 +6,7 @@ import {
 	IDLE_LOOP,
 	type FaceName,
 	useAscii,
-} from '../src/faces.js';
+} from '../src/ui/faces.js';
 
 const names: FaceName[] = [
 	'rest',

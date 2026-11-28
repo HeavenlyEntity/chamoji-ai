@@ -3,7 +3,7 @@ import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {clearPendingWhy, loadComposeConfig, runGit} from '@chamoji/core';
 import {readAiSettings} from '../ai/ai.js';
-import {composeImpact} from '../impact.js';
+import {composeImpact} from '../ui/impact.js';
 import {PREFLIGHT_FAILED, type CommandContext} from './context.js';
 import {
 	adviceFor,

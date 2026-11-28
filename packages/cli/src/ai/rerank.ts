@@ -1,6 +1,6 @@
 import type {IntentCard, MemoryHit} from '@chamoji/core';
 import {redact} from './jev-classifier.js';
-import {stripControl} from '../text.js';
+import {stripControl} from '../ui/text.js';
 
 /** Puts memory hits in a new order, for a query. It never adds or drops one. */
 export type MemoryReranker = (

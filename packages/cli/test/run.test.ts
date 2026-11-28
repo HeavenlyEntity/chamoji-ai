@@ -10,8 +10,8 @@ import {
 	type RepoStep,
 } from '../../core/test/helpers/fixture-repo.js';
 import {run, wantsFace} from '../src/run.js';
-import {LOGO_FRAMES} from '../src/logo-frames.js';
-import {SHORT_HELP, TAGLINE} from '../src/welcome.js';
+import {LOGO_FRAMES} from '../src/ui/logo-frames.js';
+import {SHORT_HELP, TAGLINE} from '../src/ui/welcome.js';
 import {recordingFace} from './helpers/recording-face.js';
 
 const execFileAsync = promisify(execFile);

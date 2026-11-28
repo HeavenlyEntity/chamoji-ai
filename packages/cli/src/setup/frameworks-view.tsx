@@ -1,6 +1,6 @@
 import {Box, Text} from 'ink';
-import {FRAMEWORK_ICONS, ICON_COLUMNS} from '../framework-icons.js';
-import {stripControlLines} from '../text.js';
+import {FRAMEWORK_ICONS, ICON_COLUMNS} from '../ui/framework-icons.js';
+import {stripControlLines} from '../ui/text.js';
 import {colorsFor, nameOf, type FrameworkRow} from './frameworks.js';
 
 /** Below this width the summary draws a ● and the name, not the large icon. */

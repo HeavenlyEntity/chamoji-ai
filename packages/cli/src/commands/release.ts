@@ -8,7 +8,7 @@ import {
 	type PublishOutcome,
 	type ReadyPlan,
 } from '@chamoji/core';
-import {stripControlLines} from '../text.js';
+import {stripControlLines} from '../ui/text.js';
 import {NO_RELEASE_NEEDED, type CommandContext} from './context.js';
 import {
 	announceHeld,

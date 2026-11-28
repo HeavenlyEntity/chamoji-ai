@@ -1,6 +1,6 @@
 import type {DetectedFramework, LayoutDetection} from '@chamoji/core';
-import {FALLBACK_HEX, FRAMEWORK_ICONS} from '../framework-icons.js';
-import {relativeLuminance} from '../foil.js';
+import {FALLBACK_HEX, FRAMEWORK_ICONS} from '../ui/framework-icons.js';
+import {relativeLuminance} from '../ui/foil.js';
 
 export type FrameworkRow = {framework: DetectedFramework; units: string[]};
 

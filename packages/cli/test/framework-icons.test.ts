@@ -5,7 +5,7 @@ import {
 	FRAMEWORK_ICONS,
 	ICON_COLUMNS,
 	ICON_ROWS,
-} from '../src/framework-icons.js';
+} from '../src/ui/framework-icons.js';
 
 const allowed = new Set(' ▘▝▀▖▌▞▛▗▚▐▜▄▙▟█');
 
@@ -51,7 +51,7 @@ test("the generated header carries Phosphor's copyright line", () => {
 		.find(line => line.startsWith('Copyright'))!
 		.trim();
 	const source = readFileSync(
-		new URL('../src/framework-icons.ts', import.meta.url),
+		new URL('../src/ui/framework-icons.ts', import.meta.url),
 		'utf8',
 	);
 	const header = source.slice(0, source.indexOf('export'));

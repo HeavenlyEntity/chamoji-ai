@@ -1,6 +1,6 @@
 import type {Preview, PreviewUnit} from '@chamoji/core';
 import {Box, Text} from 'ink';
-import {stripControlLines} from '../text.js';
+import {stripControlLines} from '../ui/text.js';
 
 /** Something the screen asked for: still running, or its value, or why it failed. */
 export type Loaded<T> =

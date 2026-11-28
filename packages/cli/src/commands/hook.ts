@@ -3,7 +3,7 @@ import path from 'node:path';
 import {loadComposeConfig, runGit, shouldPrompt} from '@chamoji/core';
 import {readAiSettings} from '../ai/ai.js';
 import {uninstallHook} from '../hook.js';
-import {composeImpact} from '../impact.js';
+import {composeImpact} from '../ui/impact.js';
 import type {ComposerTerminal} from '../run.js';
 import {setUpHook} from '../setup/steps.js';
 import {PREFLIGHT_FAILED, type CommandContext} from './context.js';

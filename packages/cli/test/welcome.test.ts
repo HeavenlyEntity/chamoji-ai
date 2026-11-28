@@ -1,7 +1,7 @@
 import {expect, test} from 'vitest';
-import {FACES, ASCII_FACES} from '../src/faces.js';
-import {LOGO_FRAMES, LOGO_HEIGHT} from '../src/logo-frames.js';
-import {INTRO, playWelcome, SHORT_HELP, TAGLINE} from '../src/welcome.js';
+import {FACES, ASCII_FACES} from '../src/ui/faces.js';
+import {LOGO_FRAMES, LOGO_HEIGHT} from '../src/ui/logo-frames.js';
+import {INTRO, playWelcome, SHORT_HELP, TAGLINE} from '../src/ui/welcome.js';
 
 const HIDE = '\u001B[?25l';
 const SHOW = '\u001B[?25h';

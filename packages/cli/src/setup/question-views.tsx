@@ -6,7 +6,7 @@ import {
 	type SetupAnswers,
 } from '@chamoji/core';
 import {Box, Text} from 'ink';
-import {stripControlLines} from '../text.js';
+import {stripControlLines} from '../ui/text.js';
 import {FrameworkSummary} from './frameworks-view.js';
 import type {FrameworkRow} from './frameworks.js';
 import type {Loaded} from './preview-pane.js';

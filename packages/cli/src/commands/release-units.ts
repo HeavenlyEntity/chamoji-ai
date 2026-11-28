@@ -23,8 +23,8 @@ import {
 	type UnitPending,
 	type UnitPlan,
 } from '@chamoji/core';
-import {runStep} from '../face.js';
-import {stripControlLines} from '../text.js';
+import {runStep} from '../ui/face.js';
+import {stripControlLines} from '../ui/text.js';
 import {NO_RELEASE_NEEDED, type CommandContext} from './context.js';
 import {
 	announceHeld,

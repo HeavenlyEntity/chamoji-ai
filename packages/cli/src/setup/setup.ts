@@ -30,7 +30,7 @@ import {
 } from '@chamoji/core';
 import {writeAtomically} from '../commands/init.js';
 import type {GhRunner, Io} from '../run.js';
-import {stripControlLines} from '../text.js';
+import {stripControlLines} from '../ui/text.js';
 import {
 	checkPushRules,
 	githubRepo,
