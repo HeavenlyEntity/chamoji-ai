@@ -1,6 +1,6 @@
-import {readCommits} from './git.js';
-import {parseCommit} from './parse.js';
-import type {ParsedCommit} from './types.js';
+import {readCommits} from '../git.js';
+import {parseCommit} from '../parse.js';
+import type {ParsedCommit} from '../types.js';
 import {judgeWhy} from './why-quality.js';
 
 /** A commit near the one asked about, shown as a clue. */

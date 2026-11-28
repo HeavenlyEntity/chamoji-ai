@@ -1,4 +1,4 @@
-import type {IntentCard} from './types.js';
+import type {IntentCard} from '../types.js';
 
 /** Why a `Why:` line was judged thin. */
 export type WhyReason =

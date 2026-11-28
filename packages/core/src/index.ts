@@ -150,7 +150,7 @@ export {
 	whyWords,
 	type WhyReason,
 	type WhyVerdict,
-} from './why-quality.js';
+} from './notes/why-quality.js';
 export {
 	NOTES_REF,
 	mergeCards,
@@ -159,7 +159,7 @@ export {
 	readNoteCard,
 	readNoteCards,
 	writeNoteCard,
-} from './why-notes.js';
+} from './notes/why-notes.js';
 export {
 	PENDING_WHY_MAX_AGE_MS,
 	clearPendingWhy,
@@ -167,15 +167,15 @@ export {
 	writePendingWhy,
 	type PendingWhy,
 	type WhyDraft,
-} from './pending-why.js';
-export {OutsideRepoError, listThinWhys, type ThinWhy} from './thin-whys.js';
+} from './notes/pending-why.js';
+export {OutsideRepoError, listThinWhys, type ThinWhy} from './notes/thin-whys.js';
 export {
 	findClues,
 	prNumber,
 	type NearbyCommit,
 	type WhyClues,
 	type WhyQuality,
-} from './why-clues.js';
+} from './notes/why-clues.js';
 export {
 	MEMORY_REF,
 	MEMORY_REMOTE_REF,

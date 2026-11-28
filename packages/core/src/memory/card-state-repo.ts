@@ -20,7 +20,7 @@ import {
 	readRevertedHash,
 	readRevertedMainline,
 } from './resolves.js';
-import {NOTES_REF, mergeCards, readNoteCards} from '../why-notes.js';
+import {NOTES_REF, mergeCards, readNoteCards} from '../notes/why-notes.js';
 import {STATUSES, isSlug, type WorkstreamStatus} from '../workstreams.js';
 
 /**
