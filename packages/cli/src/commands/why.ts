@@ -26,12 +26,12 @@ import {
 	type WhyQuality,
 	type WhyReason,
 } from '@chamoji/core';
-import {NO_FACE, runStep} from './face.js';
-import {MISSING_KEY} from './env.js';
-import type {Io} from './run.js';
-import {stripControl} from './text.js';
-import {withTimeout} from './advisor.js';
-import {WHY_CHECK_TIMEOUT_MS, type WhyChecker} from './why-check.js';
+import {NO_FACE, runStep} from '../face.js';
+import {MISSING_KEY} from '../env.js';
+import type {Io} from '../run.js';
+import {stripControl} from '../text.js';
+import {withTimeout} from '../advisor.js';
+import {WHY_CHECK_TIMEOUT_MS, type WhyChecker} from '../why-check.js';
 import {
 	cardLines,
 	cluesWithLines,
@@ -40,7 +40,7 @@ import {
 	replyLines,
 	unavailable,
 	warnUnavailable,
-} from './line-states.js';
+} from '../line-states.js';
 
 /** Same code run.ts uses for a command that was used wrongly. */
 const USAGE_ERROR = 2;

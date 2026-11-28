@@ -26,7 +26,7 @@ import {
 	gitOutput,
 	type FixtureRepo,
 } from '../../core/test/helpers/fixture-repo.js';
-import {agentsConnected} from '../src/init.js';
+import {agentsConnected} from '../src/commands/init.js';
 import {run} from '../src/run.js';
 import {recordingFace} from './helpers/recording-face.js';
 

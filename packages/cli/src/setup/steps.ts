@@ -15,7 +15,7 @@ import {
 	onPath,
 	setUpAgents,
 	setUpMemory,
-} from '../init.js';
+} from '../commands/init.js';
 import type {Io} from '../run.js';
 import {stripControlLines} from '../text.js';
 
