@@ -10,7 +10,7 @@ import {
 	type RepoStep,
 } from '../../core/test/helpers/fixture-repo.js';
 import {fakeSsh} from '../../core/test/helpers/fake-ssh.js';
-import type {JevClient} from '../src/jev-classifier.js';
+import type {JevClient} from '../src/ai/jev-classifier.js';
 import {run, type GhRunner} from '../src/run.js';
 import {recordingFace} from './helpers/recording-face.js';
 import {

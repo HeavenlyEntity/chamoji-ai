@@ -30,7 +30,7 @@ import {
 	type Step,
 	type StepOutcome,
 } from '../face.js';
-import type {MemoryReranker} from '../rerank.js';
+import type {MemoryReranker} from '../ai/rerank.js';
 import type {Io} from '../run.js';
 import {stripControl} from '../text.js';
 import {

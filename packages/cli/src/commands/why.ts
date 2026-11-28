@@ -30,8 +30,8 @@ import {NO_FACE, runStep} from '../face.js';
 import {MISSING_KEY} from '../env.js';
 import type {Io} from '../run.js';
 import {stripControl} from '../text.js';
-import {withTimeout} from '../advisor.js';
-import {WHY_CHECK_TIMEOUT_MS, type WhyChecker} from '../why-check.js';
+import {withTimeout} from '../ai/advisor.js';
+import {WHY_CHECK_TIMEOUT_MS, type WhyChecker} from '../ai/why-check.js';
 import {
 	cardLines,
 	cluesWithLines,

@@ -16,9 +16,9 @@ import {
 	HINT_THRESHOLD,
 	PRESELECT_THRESHOLD,
 	type Advice,
-} from './advisor.js';
+} from './ai/advisor.js';
 import {stripControl} from './text.js';
-import {WHY_CHECK_TIMEOUT_MS} from './why-check.js';
+import {WHY_CHECK_TIMEOUT_MS} from './ai/why-check.js';
 
 type Step =
 	| 'gitmoji'

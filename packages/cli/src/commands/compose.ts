@@ -11,13 +11,13 @@ import {
 	stampWorkstream,
 	type WhyDraft,
 } from '@chamoji/core';
-import type {Advice} from '../advisor.js';
+import type {Advice} from '../ai/advisor.js';
 import {
 	realAdvisor,
 	realAdvisorClient,
 	realWhyChecker,
 	type AiSettings,
-} from '../ai.js';
+} from '../ai/ai.js';
 import {compose, type ComposerProps} from '../composer.js';
 import type {ComposerTerminal} from '../run.js';
 import {draftFromSession} from '../agents/session-why.js';

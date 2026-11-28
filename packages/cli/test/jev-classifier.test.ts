@@ -6,7 +6,7 @@ import {
 	jevFace,
 	redact,
 	type JevClient,
-} from '../src/jev-classifier.js';
+} from '../src/ai/jev-classifier.js';
 import {recordingFace} from './helpers/recording-face.js';
 
 type Request = Parameters<JevClient['systemOne']>[0];

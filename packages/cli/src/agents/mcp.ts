@@ -19,9 +19,9 @@ import {
 	type BriefSection,
 } from '@chamoji/core';
 import {MISSING_KEY} from '../env.js';
-import {redact, withoutTrailers} from '../jev-classifier.js';
+import {redact, withoutTrailers} from '../ai/jev-classifier.js';
 import {isRecord} from '../records.js';
-import type {MemoryReranker} from '../rerank.js';
+import type {MemoryReranker} from '../ai/rerank.js';
 import type {Io} from '../run.js';
 import {stripControl, stripControlLines} from '../text.js';
 import {MAX_WHY, cleanReason} from './why-draft.js';

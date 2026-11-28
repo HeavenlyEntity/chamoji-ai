@@ -1,6 +1,6 @@
 import {expect, test, vi} from 'vitest';
-import type {AdvisorClient} from '../src/advisor.js';
-import {createWhyChecker, WHY_CHECK_VERSION} from '../src/why-check.js';
+import type {AdvisorClient} from '../src/ai/advisor.js';
+import {createWhyChecker, WHY_CHECK_VERSION} from '../src/ai/why-check.js';
 
 const input = {
 	title: 'Make the code better',

@@ -8,8 +8,8 @@ import {
 } from '@chamoji/core';
 import meow from 'meow';
 import {runAgentHook} from './agents/agent-hook.js';
-import {createCommitAdvisor, type Advice} from './advisor.js';
-import {jevClassifier, realReranker, realWhyChecker} from './ai.js';
+import {createCommitAdvisor, type Advice} from './ai/advisor.js';
+import {jevClassifier, realReranker, realWhyChecker} from './ai/ai.js';
 import {
 	ghIn,
 	PREFLIGHT_FAILED,
@@ -26,22 +26,22 @@ import type {ComposerProps, Impact} from './composer.js';
 import {NO_FACE, type Face, type Step} from './face.js';
 import {hasFace} from './face-settings.js';
 import type {Theme} from './foil.js';
-import {jevFace, type JevClient} from './jev-classifier.js';
+import {jevFace, type JevClient} from './ai/jev-classifier.js';
 import {runInit} from './commands/init.js';
 import {runSetup, type SetupScreen} from './setup/setup.js';
 import {isStepName, nothingSetUp} from './setup/steps.js';
 import {runMcp} from './agents/mcp.js';
 import {runMemory} from './commands/memory.js';
-import type {MemoryReranker} from './rerank.js';
+import type {MemoryReranker} from './ai/rerank.js';
 import {stripControlLines} from './text.js';
 import type {UpdateCheck} from './update-check.js';
 import {startWarmUp} from './agents/session-brief.js';
 import {oneLineLogo, playWelcome, SHORT_HELP, TAGLINE} from './welcome.js';
 import {runWhy} from './commands/why.js';
-import type {WhyChecker} from './why-check.js';
+import type {WhyChecker} from './ai/why-check.js';
 import {runWorkstream} from './commands/ws.js';
 
-export type {AiSettings} from './ai.js';
+export type {AiSettings} from './ai/ai.js';
 export {NO_RELEASE_NEEDED, PREFLIGHT_FAILED} from './commands/context.js';
 
 export type Io = {

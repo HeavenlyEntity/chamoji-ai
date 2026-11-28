@@ -29,7 +29,7 @@ const {TypeSafeClient} = await import(
 	pathToFileURL(require.resolve('@typesafe-ai/sdk')).href
 );
 const {createCommitAdvisor} = await import(
-	pathToFileURL(path.join(cliDir, 'dist/advisor.js')).href
+	pathToFileURL(path.join(cliDir, 'dist/ai/advisor.js')).href
 );
 const {findGitmoji, normalizeEmoji} = await import(
 	pathToFileURL(path.join(root, 'packages/core/dist/index.js')).href

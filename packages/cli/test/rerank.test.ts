@@ -4,15 +4,15 @@ import {
 	createRepo,
 	type FixtureRepo,
 } from '../../core/test/helpers/fixture-repo.js';
-import {redact} from '../src/jev-classifier.js';
-import {jevReranker, type RerankClient} from '../src/rerank.js';
+import {redact} from '../src/ai/jev-classifier.js';
+import {jevReranker, type RerankClient} from '../src/ai/rerank.js';
 
 /** Each text the rerank handed to `redact`. */
 const redacted = vi.hoisted(() => [] as string[]);
 
-vi.mock('../src/jev-classifier.js', async importOriginal => {
+vi.mock('../src/ai/jev-classifier.js', async importOriginal => {
 	const real =
-		await importOriginal<typeof import('../src/jev-classifier.js')>();
+		await importOriginal<typeof import('../src/ai/jev-classifier.js')>();
 	return {
 		...real,
 		redact(text: string) {
