@@ -10,7 +10,8 @@ import {
 } from '../../core/test/helpers/fixture-repo.js';
 
 vi.mock('../src/agents/session-why.js', async importOriginal => {
-	const actual = await importOriginal<typeof import('../src/agents/session-why.js')>();
+	const actual =
+		await importOriginal<typeof import('../src/agents/session-why.js')>();
 	return {...actual, draftFromSession: vi.fn(actual.draftFromSession)};
 });
 

@@ -1,7 +1,11 @@
 import {open, readdir, stat} from 'node:fs/promises';
 import path from 'node:path';
 import {CAUSAL_MARKERS, judgeWhy, whyWords, type WhyDraft} from '@chamoji/core';
-import {ADVICE_TIMEOUT_MS, withTimeout, type AdvisorClient} from '../ai/advisor.js';
+import {
+	ADVICE_TIMEOUT_MS,
+	withTimeout,
+	type AdvisorClient,
+} from '../ai/advisor.js';
 import {redact} from '../ai/jev-classifier.js';
 import {cleanReason, MAX_WHY} from './why-draft.js';
 
