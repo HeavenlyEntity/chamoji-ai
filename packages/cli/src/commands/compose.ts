@@ -17,7 +17,7 @@ import {
 	realAdvisorClient,
 	realWhyChecker,
 	type AiSettings,
-} from '../ai/ai.js';
+} from '../ai/clients.js';
 import {compose, type ComposerProps} from '../ui/composer.js';
 import type {ComposerTerminal} from '../run.js';
 import {draftFromSession} from '../agents/session-why.js';

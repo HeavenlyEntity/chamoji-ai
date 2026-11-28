@@ -9,7 +9,7 @@ import {
 import meow from 'meow';
 import {runAgentHook} from './agents/agent-hook.js';
 import {createCommitAdvisor, type Advice} from './ai/advisor.js';
-import {jevClassifier, realReranker, realWhyChecker} from './ai/ai.js';
+import {jevClassifier, realReranker, realWhyChecker} from './ai/clients.js';
 import {
 	ghIn,
 	PREFLIGHT_FAILED,
@@ -41,7 +41,7 @@ import {runWhy} from './commands/why.js';
 import type {WhyChecker} from './ai/why-check.js';
 import {runWorkstream} from './commands/ws.js';
 
-export type {AiSettings} from './ai/ai.js';
+export type {AiSettings} from './ai/clients.js';
 export {NO_RELEASE_NEEDED, PREFLIGHT_FAILED} from './commands/context.js';
 
 export type Io = {

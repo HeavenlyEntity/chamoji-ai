@@ -1,7 +1,7 @@
 import {readFile, writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import {loadComposeConfig, runGit, shouldPrompt} from '@chamoji/core';
-import {readAiSettings} from '../ai/ai.js';
+import {readAiSettings} from '../ai/clients.js';
 import {uninstallHook} from '../system/hook.js';
 import {composeImpact} from '../ui/impact.js';
 import type {ComposerTerminal} from '../run.js';
