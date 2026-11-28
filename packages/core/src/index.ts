@@ -1,11 +1,11 @@
-export {blameLine, parseLocation, WhyError, type BlameResult} from './blame.js';
+export {blameLine, parseLocation, WhyError, type BlameResult} from './memory/blame.js';
 export {
 	buildIndex,
 	queryIndex,
 	tokenize,
 	type Bm25Index,
 	type SearchDocument,
-} from './bm25.js';
+} from './memory/bm25.js';
 export {
 	buildChangelog,
 	buildRelease,
@@ -101,7 +101,7 @@ export {
 	linesOf,
 	normalizeLine,
 	type CardKind,
-} from './card-lines.js';
+} from './memory/card-lines.js';
 export {
 	foldCardState,
 	linesFor,
@@ -112,8 +112,8 @@ export {
 	type FoldInput,
 	type LineState,
 	type PublicLine,
-} from './card-state.js';
-export {cardStatePath, readCardState} from './card-state-repo.js';
+} from './memory/card-state.js';
+export {cardStatePath, readCardState} from './memory/card-state-repo.js';
 export {
 	BRIEF_SECTIONS,
 	DEFAULT_BRIEF_BUDGET,
@@ -122,24 +122,24 @@ export {
 	renderBrief,
 	type BriefInput,
 	type BriefSection,
-} from './brief.js';
-export {readBrief, type Brief} from './brief-repo.js';
+} from './memory/brief.js';
+export {readBrief, type Brief} from './memory/brief-repo.js';
 export {
 	MIN_CHANGED,
 	linesChanged,
 	nudgeText,
 	readChangedSources,
 	type LineChange,
-} from './lines-changed.js';
+} from './memory/lines-changed.js';
 export {stripControl, stripControlLines} from './text.js';
-export {ResolveError, isResolveCommit, resolveLine} from './card-resolve.js';
+export {ResolveError, isResolveCommit, resolveLine} from './memory/card-resolve.js';
 export {readIntent} from './intent.js';
 export {
 	readResolves,
 	readRevertedHash,
 	readRevertedMainline,
 	type Resolve,
-} from './resolves.js';
+} from './memory/resolves.js';
 export {
 	ACTION_VERBS,
 	CAUSAL_MARKERS,
@@ -190,7 +190,7 @@ export {
 	writeTree,
 	type MemoryCommit,
 	type MemoryEntry,
-} from './memory.js';
+} from './memory/memory.js';
 export {
 	MEMORY_FETCH_REFSPEC,
 	fetchesMemory,
@@ -202,9 +202,9 @@ export {
 	type SyncOptions,
 	type SyncResult,
 	type SyncStep,
-} from './memory-sync.js';
-export {reindexMemory, searchMemory, type MemoryHit} from './memory-index.js';
-export {readSurvival, type Survival} from './line-survival.js';
+} from './memory/memory-sync.js';
+export {reindexMemory, searchMemory, type MemoryHit} from './memory/memory-index.js';
+export {readSurvival, type Survival} from './memory/line-survival.js';
 export {parseCommit} from './parse.js';
 export {
 	escapeHtml,

@@ -1,12 +1,12 @@
 import {writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import {afterEach, expect, test} from 'vitest';
-import {blameLine, parseLocation, WhyError} from '../src/blame.js';
+import {blameLine, parseLocation, WhyError} from '../../src/memory/blame.js';
 import {
 	createRepo,
 	gitOutput,
 	type FixtureRepo,
-} from './helpers/fixture-repo.js';
+} from '../helpers/fixture-repo.js';
 
 let repo: FixtureRepo | undefined;
 afterEach(async () => {

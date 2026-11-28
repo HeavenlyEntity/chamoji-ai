@@ -9,10 +9,10 @@ import {
 	type CardStateStamp,
 } from './card-state-repo.js';
 import type {CardState} from './card-state.js';
-import {listTags, readCommits, runGit} from './git.js';
-import {parseCommit} from './parse.js';
-import {stripControlLines} from './text.js';
-import {WORKSTREAMS_FILE, readWorkstreams} from './workstreams.js';
+import {listTags, readCommits, runGit} from '../git.js';
+import {parseCommit} from '../parse.js';
+import {stripControlLines} from '../text.js';
+import {WORKSTREAMS_FILE, readWorkstreams} from '../workstreams.js';
 
 /**
  * Bump it when the file's layout or what goes into it changes, and whenever

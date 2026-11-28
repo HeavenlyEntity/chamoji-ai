@@ -11,17 +11,17 @@ import {
 	type FoldInput,
 	type LineState,
 } from './card-state.js';
-import {readCommitFiles, readCommits, runGit, runGitWithInput} from './git.js';
+import {readCommitFiles, readCommits, runGit, runGitWithInput} from '../git.js';
 import {readSurvival, topLevel, type Survival} from './line-survival.js';
 import {MEMORY_REF, listMemory, shallowStampOf} from './memory.js';
-import {parseCommit} from './parse.js';
+import {parseCommit} from '../parse.js';
 import {
 	readResolves,
 	readRevertedHash,
 	readRevertedMainline,
 } from './resolves.js';
-import {NOTES_REF, mergeCards, readNoteCards} from './why-notes.js';
-import {STATUSES, isSlug, type WorkstreamStatus} from './workstreams.js';
+import {NOTES_REF, mergeCards, readNoteCards} from '../why-notes.js';
+import {STATUSES, isSlug, type WorkstreamStatus} from '../workstreams.js';
 
 /**
  * Bump it when the file's layout or what goes into it changes. Bump the

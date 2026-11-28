@@ -2,7 +2,7 @@ import {randomUUID} from 'node:crypto';
 import {mkdir, readFile, rename, rm, writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import {runGit} from './git.js';
-import {headOf} from './memory.js';
+import {headOf} from './memory/memory.js';
 
 /** A reason the user gave their agent, kept until the next commit. */
 export type PendingWhy = {

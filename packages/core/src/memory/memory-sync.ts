@@ -1,4 +1,4 @@
-import {runGit} from './git.js';
+import {runGit} from '../git.js';
 import {
 	MEMORY_REF,
 	MEMORY_REMOTE_REF,

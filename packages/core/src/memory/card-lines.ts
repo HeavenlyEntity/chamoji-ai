@@ -1,5 +1,5 @@
 import {createHash} from 'node:crypto';
-import type {IntentCard} from './types.js';
+import type {IntentCard} from '../types.js';
 
 /** The card fields whose lines carry a state: everything but `Why`. */
 export type CardKind = 'constraint' | 'gotcha' | 'followUp';

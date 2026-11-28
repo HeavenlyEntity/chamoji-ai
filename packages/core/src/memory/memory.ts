@@ -1,15 +1,15 @@
 import {createHash} from 'node:crypto';
 import {readFile, rm} from 'node:fs/promises';
 import path from 'node:path';
-import {readCommits, runGit, runGitWithInput} from './git.js';
-import {parseCommit} from './parse.js';
-import type {IntentCard} from './types.js';
+import {readCommits, runGit, runGitWithInput} from '../git.js';
+import {parseCommit} from '../parse.js';
+import type {IntentCard} from '../types.js';
 import {
 	STATUSES,
 	isSlug,
 	readWorkstreams,
 	type WorkstreamStatus,
-} from './workstreams.js';
+} from '../workstreams.js';
 
 export const MEMORY_REF = 'refs/chamoji/memory';
 

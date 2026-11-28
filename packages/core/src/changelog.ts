@@ -1,5 +1,5 @@
 import semver from 'semver';
-import {isResolveCommit} from './card-resolve.js';
+import {isResolveCommit} from './memory/card-resolve.js';
 import {
 	assertGitRepo,
 	assertRevision,

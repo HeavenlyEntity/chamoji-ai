@@ -1,7 +1,7 @@
 import {mkdir, writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import {afterEach, expect, test, vi} from 'vitest';
-import {runGitWithInput} from '../src/git.js';
+import {runGitWithInput} from '../../src/git.js';
 import {
 	MEMORY_REF,
 	MEMORY_REMOTE_REF,
@@ -14,18 +14,18 @@ import {
 	readTree,
 	snapshotWorkstream,
 	writeTree,
-} from '../src/memory.js';
+} from '../../src/memory/memory.js';
 import {
 	createRepo,
 	gitOutput,
 	type FixtureRepo,
-} from './helpers/fixture-repo.js';
+} from '../helpers/fixture-repo.js';
 
 /** Runs just before the next real `update-ref`, to move the ref under a write. */
 const race = vi.hoisted(() => ({before: [] as Array<() => Promise<unknown>>}));
 
-vi.mock('../src/git.js', async importOriginal => {
-	const real = await importOriginal<typeof import('../src/git.js')>();
+vi.mock('../../src/git.js', async importOriginal => {
+	const real = await importOriginal<typeof import('../../src/git.js')>();
 	return {
 		...real,
 		async runGit(args: string[], cwd: string) {

@@ -1,5 +1,5 @@
 import {expect, test} from 'vitest';
-import {cardLineId, linesOf} from '../src/card-lines.js';
+import {cardLineId, linesOf} from '../../src/memory/card-lines.js';
 
 test('an id is a kind letter, a dash and 8 hex characters', () => {
 	expect(cardLineId('constraint', 'The ref layout is fixed.')).toMatch(

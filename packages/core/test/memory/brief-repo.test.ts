@@ -2,15 +2,15 @@ import {mkdir, mkdtemp, readFile, rm, writeFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {afterEach, expect, test} from 'vitest';
-import {readBrief, readBriefInput} from '../src/brief-repo.js';
-import {DEFAULT_BRIEF_BUDGET} from '../src/brief.js';
-import {cardLineId} from '../src/card-lines.js';
-import {cardStatePath, readCardState} from '../src/card-state-repo.js';
+import {readBrief, readBriefInput} from '../../src/memory/brief-repo.js';
+import {DEFAULT_BRIEF_BUDGET} from '../../src/memory/brief.js';
+import {cardLineId} from '../../src/memory/card-lines.js';
+import {cardStatePath, readCardState} from '../../src/memory/card-state-repo.js';
 import {
 	createRepo,
 	gitOutput,
 	type FixtureRepo,
-} from './helpers/fixture-repo.js';
+} from '../helpers/fixture-repo.js';
 
 let repo: FixtureRepo | undefined;
 afterEach(async () => {

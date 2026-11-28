@@ -5,8 +5,8 @@ import {
 	MIN_BRIEF_BUDGET,
 	renderBrief,
 	type BriefInput,
-} from '../src/brief.js';
-import type {CardLine} from '../src/card-state.js';
+} from '../../src/memory/brief.js';
+import type {CardLine} from '../../src/memory/card-state.js';
 
 const HEAD = 'abcdef0123456789'.repeat(2) + 'abcdef01';
 const H1 = '1234567' + 'a'.repeat(33);
