@@ -1,7 +1,7 @@
 import {execFile} from 'node:child_process';
-import {runGit, runGitWithInput} from './git.js';
-import {readIntent} from './intent.js';
-import type {IntentCard} from './types.js';
+import {runGit, runGitWithInput} from '../git.js';
+import {readIntent} from '../intent.js';
+import type {IntentCard} from '../types.js';
 
 /** Where a better reason for an old commit lives; history is never rewritten. */
 export const NOTES_REF = 'refs/notes/chamoji';

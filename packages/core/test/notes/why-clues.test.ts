@@ -1,8 +1,8 @@
 import {afterEach, expect, test} from 'vitest';
-import {readCommits} from '../src/git.js';
-import {parseCommit} from '../src/parse.js';
-import {findClues, prNumber} from '../src/why-clues.js';
-import {createRepo, type FixtureRepo} from './helpers/fixture-repo.js';
+import {readCommits} from '../../src/git.js';
+import {parseCommit} from '../../src/parse.js';
+import {findClues, prNumber} from '../../src/notes/why-clues.js';
+import {createRepo, type FixtureRepo} from '../helpers/fixture-repo.js';
 
 let repo: FixtureRepo | undefined;
 afterEach(async () => {

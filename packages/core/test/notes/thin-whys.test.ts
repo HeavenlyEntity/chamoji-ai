@@ -1,13 +1,13 @@
 import path from 'node:path';
 import {realpath} from 'node:fs/promises';
 import {afterEach, expect, test} from 'vitest';
-import {OutsideRepoError, listThinWhys} from '../src/thin-whys.js';
-import {writeNoteCard} from '../src/why-notes.js';
+import {OutsideRepoError, listThinWhys} from '../../src/notes/thin-whys.js';
+import {writeNoteCard} from '../../src/notes/why-notes.js';
 import {
 	createRepo,
 	gitOutput,
 	type FixtureRepo,
-} from './helpers/fixture-repo.js';
+} from '../helpers/fixture-repo.js';
 
 let repo: FixtureRepo | undefined;
 afterEach(async () => {

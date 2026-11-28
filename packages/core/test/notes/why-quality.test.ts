@@ -1,12 +1,12 @@
 import {expect, test} from 'vitest';
-import type {IntentCard, WhyReason} from '../src/index.js';
+import type {IntentCard, WhyReason} from '../../src/index.js';
 import {
 	CAUSAL_MARKERS,
 	WHY_ADVICE,
 	judgeWhy,
 	whyWords,
-} from '../src/why-quality.js';
-import labels from './fixtures/why-labels.json' with {type: 'json'};
+} from '../../src/notes/why-quality.js';
+import labels from '../fixtures/why-labels.json' with {type: 'json'};
 
 type Row = {
 	subject: string;

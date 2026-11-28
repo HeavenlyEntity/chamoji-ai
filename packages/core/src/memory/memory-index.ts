@@ -19,8 +19,8 @@ import {
 } from './memory.js';
 import {parseCommit} from '../parse.js';
 import type {IntentCard} from '../types.js';
-import {judgeWhy} from '../why-quality.js';
-import {NOTES_REF, mergeCards, readNoteCards} from '../why-notes.js';
+import {judgeWhy} from '../notes/why-quality.js';
+import {NOTES_REF, mergeCards, readNoteCards} from '../notes/why-notes.js';
 
 /** A commit or a workstream summary that matched a search. */
 export type MemoryHit = {

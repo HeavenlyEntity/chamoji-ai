@@ -6,12 +6,12 @@ import {
 	readNoteCard,
 	readNoteCards,
 	writeNoteCard,
-} from '../src/why-notes.js';
+} from '../../src/notes/why-notes.js';
 import {
 	createRepo,
 	gitOutput,
 	type FixtureRepo,
-} from './helpers/fixture-repo.js';
+} from '../helpers/fixture-repo.js';
 
 let repo: FixtureRepo | undefined;
 afterEach(async () => {

@@ -1,8 +1,8 @@
 import {realpath} from 'node:fs/promises';
 import path from 'node:path';
-import {isResolveCommit} from './memory/card-resolve.js';
-import {readCommits, runGit} from './git.js';
-import {parseCommit} from './parse.js';
+import {isResolveCommit} from '../memory/card-resolve.js';
+import {readCommits, runGit} from '../git.js';
+import {parseCommit} from '../parse.js';
 import {judgeWhy, type WhyReason} from './why-quality.js';
 import {mergeCards, readNoteCards} from './why-notes.js';
 

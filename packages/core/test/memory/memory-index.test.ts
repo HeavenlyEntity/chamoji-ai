@@ -2,7 +2,7 @@ import {readFile, writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import {afterEach, expect, test} from 'vitest';
 import {reindexMemory, searchMemory} from '../../src/memory/memory-index.js';
-import {writeNoteCard} from '../../src/why-notes.js';
+import {writeNoteCard} from '../../src/notes/why-notes.js';
 import {archiveMemory, purgeMemory, snapshotWorkstream} from '../../src/memory/memory.js';
 import {
 	createRepo,

@@ -13,7 +13,7 @@ import {
 } from '../../src/memory/card-state-repo.js';
 import {linesFor, publicLine} from '../../src/memory/card-state.js';
 import {headOf, shallowStamp, snapshotWorkstream} from '../../src/memory/memory.js';
-import {writeNoteCard} from '../../src/why-notes.js';
+import {writeNoteCard} from '../../src/notes/why-notes.js';
 import {
 	createRepo,
 	gitOutput,

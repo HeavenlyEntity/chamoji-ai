@@ -6,12 +6,12 @@ import {
 	clearPendingWhy,
 	readPendingWhy,
 	writePendingWhy,
-} from '../src/pending-why.js';
+} from '../../src/notes/pending-why.js';
 import {
 	createRepo,
 	gitOutput,
 	type FixtureRepo,
-} from './helpers/fixture-repo.js';
+} from '../helpers/fixture-repo.js';
 
 let repo: FixtureRepo | undefined;
 afterEach(async () => {
