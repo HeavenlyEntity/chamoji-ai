@@ -9,13 +9,13 @@ import {
 	type FixtureRepo,
 } from '../../core/test/helpers/fixture-repo.js';
 
-vi.mock('../src/session-why.js', async importOriginal => {
-	const actual = await importOriginal<typeof import('../src/session-why.js')>();
+vi.mock('../src/agents/session-why.js', async importOriginal => {
+	const actual = await importOriginal<typeof import('../src/agents/session-why.js')>();
 	return {...actual, draftFromSession: vi.fn(actual.draftFromSession)};
 });
 
 const {run} = await import('../src/run.js');
-const {draftFromSession} = await import('../src/session-why.js');
+const {draftFromSession} = await import('../src/agents/session-why.js');
 
 const REASON =
 	'The provider returns 422 for stays over 365 nights so guests lose the booking after paying.';

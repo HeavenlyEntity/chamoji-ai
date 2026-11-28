@@ -9,7 +9,7 @@ import {
 	reasonCandidates,
 	recentUserMessages,
 	within,
-} from '../src/session-why.js';
+} from '../src/agents/session-why.js';
 
 const NOW = new Date('2026-11-13T12:00:00Z');
 const ROOT = '/work/my_repo';

@@ -1,6 +1,6 @@
 import {spawn} from 'node:child_process';
 import {readBrief} from '@chamoji/core';
-import {own} from './records.js';
+import {own} from '../records.js';
 
 /**
  * The sources that start a session with an empty context: a new one, one

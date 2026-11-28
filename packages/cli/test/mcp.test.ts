@@ -35,7 +35,7 @@ import {
 	runMcp,
 	sourceLabel,
 	type McpTools,
-} from '../src/mcp.js';
+} from '../src/agents/mcp.js';
 
 // The real card state, wrapped so a test can make it fail.
 vi.mock('@chamoji/core', async importOriginal => {

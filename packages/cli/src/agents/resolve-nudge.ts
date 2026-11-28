@@ -12,7 +12,7 @@ import {
 	runGit,
 	type CardState,
 } from '@chamoji/core';
-import {isRecord, own} from './records.js';
+import {isRecord, own} from '../records.js';
 import {hookDir, inTime, type SessionBriefOptions} from './session-brief.js';
 
 /** Claude Code waits for the hook before the agent goes on, so the nudge gets this long. */

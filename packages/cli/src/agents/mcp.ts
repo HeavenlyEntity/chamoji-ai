@@ -18,12 +18,12 @@ import {
 	writePendingWhy,
 	type BriefSection,
 } from '@chamoji/core';
-import {MISSING_KEY} from './env.js';
-import {redact, withoutTrailers} from './jev-classifier.js';
-import {isRecord} from './records.js';
-import type {MemoryReranker} from './rerank.js';
-import type {Io} from './run.js';
-import {stripControl, stripControlLines} from './text.js';
+import {MISSING_KEY} from '../env.js';
+import {redact, withoutTrailers} from '../jev-classifier.js';
+import {isRecord} from '../records.js';
+import type {MemoryReranker} from '../rerank.js';
+import type {Io} from '../run.js';
+import {stripControl, stripControlLines} from '../text.js';
 import {MAX_WHY, cleanReason} from './why-draft.js';
 import {
 	cluesWithLines,
@@ -32,8 +32,8 @@ import {
 	replyLines,
 	unavailable,
 	withLines,
-} from './line-states.js';
-import {findWorkstream, readWhy} from './commands/why.js';
+} from '../line-states.js';
+import {findWorkstream, readWhy} from '../commands/why.js';
 
 /**
  * What the tools do. Each answers with plain data, which becomes the
@@ -647,7 +647,7 @@ function arraysIn(
 const serverVersion = (): string => {
 	try {
 		const {version} = JSON.parse(
-			readFileSync(new URL('../package.json', import.meta.url), 'utf8'),
+			readFileSync(new URL('../../package.json', import.meta.url), 'utf8'),
 		) as {version: string};
 		return version;
 	} catch {
