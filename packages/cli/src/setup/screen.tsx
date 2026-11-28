@@ -12,7 +12,7 @@ import {shouldAnimate, shouldDrawIcons} from '../ui/face-settings.js';
 import {ASCII_FACES, FACES, IDLE_LOOP, useAscii} from '../ui/faces.js';
 import {detectTheme, paintFoil, queryBackground, type Rgb} from '../ui/foil.js';
 import {stripControlLines} from '../ui/text.js';
-import type {Terminal} from '../tty.js';
+import type {Terminal} from '../system/tty.js';
 import {colorsFor, frameworksOf} from './frameworks.js';
 import {PreviewPane, type Loaded} from './preview-pane.js';
 import {

@@ -11,7 +11,7 @@ import {
 	updateCheckEnabled,
 	updateNotice,
 	type UpdateCheck,
-} from '../src/update-check.js';
+} from '../src/system/update-check.js';
 import {run} from '../src/run.js';
 import {
 	createRepo,

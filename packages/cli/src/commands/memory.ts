@@ -22,7 +22,7 @@ import {
 	type SyncResult,
 	type SyncStep,
 } from '@chamoji/core';
-import {MISSING_KEY} from '../env.js';
+import {MISSING_KEY} from '../system/env.js';
 import {
 	gitStep,
 	NO_FACE,

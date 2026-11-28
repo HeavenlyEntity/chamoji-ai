@@ -2,15 +2,15 @@
 import {readFileSync} from 'node:fs';
 import process from 'node:process';
 import {supportsColor, supportsColorStderr} from 'chalk';
-import {takeCredentials} from './credentials.js';
+import {takeCredentials} from './system/credentials.js';
 import {createFace} from './ui/face.js';
 import {shouldAnimate} from './ui/face-settings.js';
 import {useAscii} from './ui/faces.js';
 import {detectTheme, queryBackground, themeFromEnv} from './ui/foil.js';
 import {run, showsLogo, wantsFace, type WelcomeSettings} from './run.js';
 import {terminalSetupScreen} from './setup/screen.js';
-import {openTerminal} from './tty.js';
-import {createUpdateCheck} from './update-check.js';
+import {openTerminal} from './system/tty.js';
+import {createUpdateCheck} from './system/update-check.js';
 
 const {version} = JSON.parse(
 	readFileSync(new URL('../package.json', import.meta.url), 'utf8'),

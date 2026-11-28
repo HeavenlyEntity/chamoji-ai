@@ -27,7 +27,7 @@ import {
 	gitOutput,
 	type FixtureRepo,
 } from '../../core/test/helpers/fixture-repo.js';
-import {MISSING_KEY} from '../src/env.js';
+import {MISSING_KEY} from '../src/system/env.js';
 import {redact} from '../src/ai/jev-classifier.js';
 import {
 	createTools,
