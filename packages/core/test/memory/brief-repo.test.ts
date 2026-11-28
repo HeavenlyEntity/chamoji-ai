@@ -5,7 +5,10 @@ import {afterEach, expect, test} from 'vitest';
 import {readBrief, readBriefInput} from '../../src/memory/brief-repo.js';
 import {DEFAULT_BRIEF_BUDGET} from '../../src/memory/brief.js';
 import {cardLineId} from '../../src/memory/card-lines.js';
-import {cardStatePath, readCardState} from '../../src/memory/card-state-repo.js';
+import {
+	cardStatePath,
+	readCardState,
+} from '../../src/memory/card-state-repo.js';
 import {
 	createRepo,
 	gitOutput,

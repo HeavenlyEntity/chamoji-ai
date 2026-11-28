@@ -8,7 +8,12 @@ import {
 	MemoryError,
 	runGit,
 } from '@chamoji/core';
-import {HookError, hookPath, installHook, readHookState} from '../system/hook.js';
+import {
+	HookError,
+	hookPath,
+	installHook,
+	readHookState,
+} from '../system/hook.js';
 import {
 	AGENT_FILES,
 	agentsConnected,

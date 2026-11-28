@@ -1,4 +1,9 @@
-export {blameLine, parseLocation, WhyError, type BlameResult} from './memory/blame.js';
+export {
+	blameLine,
+	parseLocation,
+	WhyError,
+	type BlameResult,
+} from './memory/blame.js';
 export {
 	buildIndex,
 	queryIndex,
@@ -132,7 +137,11 @@ export {
 	type LineChange,
 } from './memory/lines-changed.js';
 export {stripControl, stripControlLines} from './text.js';
-export {ResolveError, isResolveCommit, resolveLine} from './memory/card-resolve.js';
+export {
+	ResolveError,
+	isResolveCommit,
+	resolveLine,
+} from './memory/card-resolve.js';
 export {readIntent} from './intent.js';
 export {
 	readResolves,
@@ -168,7 +177,11 @@ export {
 	type PendingWhy,
 	type WhyDraft,
 } from './notes/pending-why.js';
-export {OutsideRepoError, listThinWhys, type ThinWhy} from './notes/thin-whys.js';
+export {
+	OutsideRepoError,
+	listThinWhys,
+	type ThinWhy,
+} from './notes/thin-whys.js';
 export {
 	findClues,
 	prNumber,
@@ -203,7 +216,11 @@ export {
 	type SyncResult,
 	type SyncStep,
 } from './memory/memory-sync.js';
-export {reindexMemory, searchMemory, type MemoryHit} from './memory/memory-index.js';
+export {
+	reindexMemory,
+	searchMemory,
+	type MemoryHit,
+} from './memory/memory-index.js';
 export {readSurvival, type Survival} from './memory/line-survival.js';
 export {parseCommit} from './parse.js';
 export {
