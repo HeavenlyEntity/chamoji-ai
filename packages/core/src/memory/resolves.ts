@@ -1,5 +1,5 @@
 import {CARD_ID} from './card-lines.js';
-import type {Trailer} from './types.js';
+import type {Trailer} from '../types.js';
 
 /** A card line a commit marks as settled, with the reason it gave, if any. */
 export type Resolve = {id: string; reason?: string};

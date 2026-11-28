@@ -9,7 +9,7 @@ import {
 	type Bm25Index,
 	type SearchDocument,
 } from './bm25.js';
-import {readCommits} from './git.js';
+import {readCommits} from '../git.js';
 import {
 	MEMORY_REF,
 	headOf,
@@ -17,10 +17,10 @@ import {
 	memoryIndexPath,
 	toCard,
 } from './memory.js';
-import {parseCommit} from './parse.js';
-import type {IntentCard} from './types.js';
-import {judgeWhy} from './why-quality.js';
-import {NOTES_REF, mergeCards, readNoteCards} from './why-notes.js';
+import {parseCommit} from '../parse.js';
+import type {IntentCard} from '../types.js';
+import {judgeWhy} from '../why-quality.js';
+import {NOTES_REF, mergeCards, readNoteCards} from '../why-notes.js';
 
 /** A commit or a workstream summary that matched a search. */
 export type MemoryHit = {

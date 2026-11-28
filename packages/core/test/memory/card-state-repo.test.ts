@@ -4,21 +4,21 @@ import {execFile} from 'node:child_process';
 import path from 'node:path';
 import {promisify} from 'node:util';
 import {afterEach, expect, test} from 'vitest';
-import {cardLineId} from '../src/card-lines.js';
+import {cardLineId} from '../../src/memory/card-lines.js';
 import {
 	ancestry,
 	cardStatePath,
 	readCardState,
 	readRepoStamp,
-} from '../src/card-state-repo.js';
-import {linesFor, publicLine} from '../src/card-state.js';
-import {headOf, shallowStamp, snapshotWorkstream} from '../src/memory.js';
-import {writeNoteCard} from '../src/why-notes.js';
+} from '../../src/memory/card-state-repo.js';
+import {linesFor, publicLine} from '../../src/memory/card-state.js';
+import {headOf, shallowStamp, snapshotWorkstream} from '../../src/memory/memory.js';
+import {writeNoteCard} from '../../src/why-notes.js';
 import {
 	createRepo,
 	gitOutput,
 	type FixtureRepo,
-} from './helpers/fixture-repo.js';
+} from '../helpers/fixture-repo.js';
 
 const execFileAsync = promisify(execFile);
 

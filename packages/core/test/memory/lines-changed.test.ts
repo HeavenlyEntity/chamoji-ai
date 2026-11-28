@@ -3,20 +3,20 @@ import {writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import {promisify} from 'node:util';
 import {afterEach, expect, test} from 'vitest';
-import type {CardLine, CardState} from '../src/card-state.js';
+import type {CardLine, CardState} from '../../src/memory/card-state.js';
 import {
 	MIN_CHANGED,
 	linesChanged,
 	nudgeText,
 	readChangedSources,
 	type LineChange,
-} from '../src/lines-changed.js';
+} from '../../src/memory/lines-changed.js';
 import {
 	createRepo,
 	gitOutput,
 	type FixtureRepo,
 	type RepoStep,
-} from './helpers/fixture-repo.js';
+} from '../helpers/fixture-repo.js';
 
 const HEAD = 'f'.repeat(40);
 const H1 = '1'.repeat(40);

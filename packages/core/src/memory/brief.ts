@@ -1,5 +1,5 @@
 import type {CardLine, CardState, LineState} from './card-state.js';
-import {stripControl} from './text.js';
+import {stripControl} from '../text.js';
 
 export const BRIEF_SECTIONS = [
 	'constraints',

@@ -2,12 +2,12 @@ import {mkdtemp, readFile, rm, writeFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {afterEach, expect, test} from 'vitest';
-import {readSurvival} from '../src/line-survival.js';
+import {readSurvival} from '../../src/memory/line-survival.js';
 import {
 	createRepo,
 	gitOutput,
 	type FixtureRepo,
-} from './helpers/fixture-repo.js';
+} from '../helpers/fixture-repo.js';
 
 let repo: FixtureRepo | undefined;
 afterEach(async () => {

@@ -1,19 +1,19 @@
 import {mkdir, writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import {afterEach, expect, test} from 'vitest';
-import {cardLineId} from '../src/card-lines.js';
+import {cardLineId} from '../../src/memory/card-lines.js';
 import {
 	ResolveError,
 	isResolveCommit,
 	resolveLine,
-} from '../src/card-resolve.js';
-import {readCardState} from '../src/card-state-repo.js';
-import {snapshotWorkstream} from '../src/memory.js';
+} from '../../src/memory/card-resolve.js';
+import {readCardState} from '../../src/memory/card-state-repo.js';
+import {snapshotWorkstream} from '../../src/memory/memory.js';
 import {
 	createRepo,
 	gitOutput,
 	type FixtureRepo,
-} from './helpers/fixture-repo.js';
+} from '../helpers/fixture-repo.js';
 
 let repo: FixtureRepo | undefined;
 afterEach(async () => {

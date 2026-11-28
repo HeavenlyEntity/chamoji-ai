@@ -3,7 +3,7 @@ import {
 	readResolves,
 	readRevertedHash,
 	readRevertedMainline,
-} from '../src/resolves.js';
+} from '../../src/memory/resolves.js';
 
 test('a trailer gives the id and the reason after it', () => {
 	expect(

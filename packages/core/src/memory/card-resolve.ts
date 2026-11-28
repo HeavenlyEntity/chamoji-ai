@@ -3,9 +3,9 @@ import path from 'node:path';
 import {CARD_ID} from './card-lines.js';
 import type {CardLine} from './card-state.js';
 import {readCardState} from './card-state-repo.js';
-import {runGit} from './git.js';
+import {runGit} from '../git.js';
 import {readResolves} from './resolves.js';
-import type {ParsedCommit} from './types.js';
+import type {ParsedCommit} from '../types.js';
 
 /** A resolve chamoji refused to record; its message is meant for the person who asked. */
 export class ResolveError extends Error {

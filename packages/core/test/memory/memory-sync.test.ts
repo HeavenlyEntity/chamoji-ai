@@ -2,7 +2,7 @@ import {mkdtemp, readFile, rm, writeFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {afterEach, expect, test, vi} from 'vitest';
-import {runGitWithInput} from '../src/git.js';
+import {runGitWithInput} from '../../src/git.js';
 import {
 	MEMORY_REF,
 	MEMORY_REMOTE_REF,
@@ -15,18 +15,18 @@ import {
 	snapshotWorkstream,
 	writeTree,
 	type MemoryEntry,
-} from '../src/memory.js';
+} from '../../src/memory/memory.js';
 import {
 	mergeTrees,
 	pullMemory,
 	syncMemory,
 	type SyncStep,
-} from '../src/memory-sync.js';
+} from '../../src/memory/memory-sync.js';
 import {
 	createRepo,
 	gitOutput,
 	type FixtureRepo,
-} from './helpers/fixture-repo.js';
+} from '../helpers/fixture-repo.js';
 
 /**
  * `before` runs just before the next real `push`, to lose a race with another
@@ -42,8 +42,8 @@ const race = vi.hoisted(() => ({
 	}>,
 }));
 
-vi.mock('../src/git.js', async importOriginal => {
-	const real = await importOriginal<typeof import('../src/git.js')>();
+vi.mock('../../src/git.js', async importOriginal => {
+	const real = await importOriginal<typeof import('../../src/git.js')>();
 	return {
 		...real,
 		async runGit(args: string[], cwd: string, env?: Record<string, string>) {

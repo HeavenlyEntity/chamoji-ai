@@ -1,7 +1,7 @@
 import {randomUUID} from 'node:crypto';
 import {mkdir, readFile, rename, rm, writeFile} from 'node:fs/promises';
 import path from 'node:path';
-import {runGit} from './git.js';
+import {runGit} from '../git.js';
 import {shallowStamp} from './memory.js';
 
 export type Survival = {

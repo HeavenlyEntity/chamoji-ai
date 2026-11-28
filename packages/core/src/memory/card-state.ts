@@ -1,8 +1,8 @@
 import {linesOf, type CardKind} from './card-lines.js';
 import type {MemoryCommit} from './memory.js';
 import type {Resolve} from './resolves.js';
-import type {IntentCard} from './types.js';
-import type {WorkstreamStatus} from './workstreams.js';
+import type {IntentCard} from '../types.js';
+import type {WorkstreamStatus} from '../workstreams.js';
 
 export type LineState =
 	| 'open'

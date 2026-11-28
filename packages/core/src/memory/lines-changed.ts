@@ -1,6 +1,6 @@
 import {clean} from './brief.js';
 import {lineOrder, type CardLine, type CardState} from './card-state.js';
-import {runGit} from './git.js';
+import {runGit} from '../git.js';
 
 /** How much of a line's text the nudge quotes. */
 const MAX_NUDGE_TEXT = 120;

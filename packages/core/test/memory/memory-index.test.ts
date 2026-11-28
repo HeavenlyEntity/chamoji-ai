@@ -1,14 +1,14 @@
 import {readFile, writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import {afterEach, expect, test} from 'vitest';
-import {reindexMemory, searchMemory} from '../src/memory-index.js';
-import {writeNoteCard} from '../src/why-notes.js';
-import {archiveMemory, purgeMemory, snapshotWorkstream} from '../src/memory.js';
+import {reindexMemory, searchMemory} from '../../src/memory/memory-index.js';
+import {writeNoteCard} from '../../src/why-notes.js';
+import {archiveMemory, purgeMemory, snapshotWorkstream} from '../../src/memory/memory.js';
 import {
 	createRepo,
 	gitOutput,
 	type FixtureRepo,
-} from './helpers/fixture-repo.js';
+} from '../helpers/fixture-repo.js';
 
 let repo: FixtureRepo | undefined;
 afterEach(async () => {

@@ -1,6 +1,6 @@
-import {assertRevision, readCommits, runGit} from './git.js';
-import {parseCommit} from './parse.js';
-import type {ParsedCommit} from './types.js';
+import {assertRevision, readCommits, runGit} from '../git.js';
+import {parseCommit} from '../parse.js';
+import type {ParsedCommit} from '../types.js';
 
 export type BlameResult =
 	| {kind: 'commit'; commit: ParsedCommit}

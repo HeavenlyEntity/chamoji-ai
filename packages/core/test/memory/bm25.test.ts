@@ -1,5 +1,5 @@
 import {expect, test} from 'vitest';
-import {buildIndex, queryIndex, tokenize} from '../src/bm25.js';
+import {buildIndex, queryIndex, tokenize} from '../../src/memory/bm25.js';
 
 const doc = (id: string, text: string, weight = 1) => ({
 	id,

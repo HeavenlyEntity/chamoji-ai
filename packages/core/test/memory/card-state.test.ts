@@ -1,13 +1,13 @@
 import {expect, test} from 'vitest';
-import {cardLineId} from '../src/card-lines.js';
+import {cardLineId} from '../../src/memory/card-lines.js';
 import {
 	foldCardState,
 	type CardLine,
 	type FoldCommit,
 	type FoldInput,
-} from '../src/card-state.js';
-import type {MemoryCommit} from '../src/memory.js';
-import type {IntentCard} from '../src/types.js';
+} from '../../src/memory/card-state.js';
+import type {MemoryCommit} from '../../src/memory/memory.js';
+import type {IntentCard} from '../../src/types.js';
 
 const HEAD = 'f'.repeat(40);
 const A = 'a'.repeat(40);
