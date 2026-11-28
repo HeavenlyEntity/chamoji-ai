@@ -15,10 +15,10 @@ import {
 	type Workstream,
 	type WorkstreamStatus,
 } from '@chamoji/core';
-import {NO_FACE, runStep} from './face.js';
-import {readHookState} from './hook.js';
-import type {Io} from './run.js';
-import {stripControl} from './text.js';
+import {NO_FACE, runStep} from '../face.js';
+import {readHookState} from '../hook.js';
+import type {Io} from '../run.js';
+import {stripControl} from '../text.js';
 
 /** Same code run.ts uses for a command that was used wrongly. */
 const USAGE_ERROR = 2;

@@ -28,7 +28,7 @@ import {
 	type SetupAnswers,
 	type Source,
 } from '@chamoji/core';
-import {writeAtomically} from '../init.js';
+import {writeAtomically} from '../commands/init.js';
 import type {GhRunner, Io} from '../run.js';
 import {stripControlLines} from '../text.js';
 import {

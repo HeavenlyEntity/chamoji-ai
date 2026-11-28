@@ -21,11 +21,11 @@ import {
 	renderJsonText,
 	runGit,
 } from '@chamoji/core';
-import {isRecord, own} from './records.js';
-import {gitStep, NO_FACE} from './face.js';
+import {isRecord, own} from '../records.js';
+import {gitStep, NO_FACE} from '../face.js';
 import {entryCount, FORCE_STEP} from './memory.js';
-import type {Io} from './run.js';
-import {stripControlLines} from './text.js';
+import type {Io} from '../run.js';
+import {stripControlLines} from '../text.js';
 
 /** A plain fetch only downloads memory into a side ref; `memory` reads the local one. */
 const SYNC_NOTE =

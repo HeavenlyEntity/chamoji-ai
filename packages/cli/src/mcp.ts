@@ -33,7 +33,7 @@ import {
 	unavailable,
 	withLines,
 } from './line-states.js';
-import {findWorkstream, readWhy} from './why.js';
+import {findWorkstream, readWhy} from './commands/why.js';
 
 /**
  * What the tools do. Each answers with plain data, which becomes the

@@ -22,17 +22,17 @@ import {
 	type SyncResult,
 	type SyncStep,
 } from '@chamoji/core';
-import {MISSING_KEY} from './env.js';
+import {MISSING_KEY} from '../env.js';
 import {
 	gitStep,
 	NO_FACE,
 	runStep,
 	type Step,
 	type StepOutcome,
-} from './face.js';
-import type {MemoryReranker} from './rerank.js';
-import type {Io} from './run.js';
-import {stripControl} from './text.js';
+} from '../face.js';
+import type {MemoryReranker} from '../rerank.js';
+import type {Io} from '../run.js';
+import {stripControl} from '../text.js';
 import {
 	cardLines,
 	readStateFor,
@@ -40,7 +40,7 @@ import {
 	unavailable,
 	warnUnavailable,
 	withLines,
-} from './line-states.js';
+} from '../line-states.js';
 
 /** Same code run.ts uses for a command that was used wrongly. */
 const USAGE_ERROR = 2;
