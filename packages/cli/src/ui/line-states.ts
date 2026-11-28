@@ -9,9 +9,9 @@ import {
 	type PublicLine,
 	type WhyClues,
 } from '@chamoji/core';
-import type {Io} from './run.js';
+import type {Io} from '../run.js';
 import {stripControl} from './text.js';
-import type {WhyReading} from './commands/why.js';
+import type {WhyReading} from '../commands/why.js';
 
 const CARD_LABELS: [keyof IntentCard, string][] = [
 	['why', 'Why'],

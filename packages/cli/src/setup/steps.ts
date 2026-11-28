@@ -17,7 +17,7 @@ import {
 	setUpMemory,
 } from '../commands/init.js';
 import type {Io} from '../run.js';
-import {stripControlLines} from '../text.js';
+import {stripControlLines} from '../ui/text.js';
 
 export type StepName = 'releases' | 'memory' | 'agents' | 'hook';
 

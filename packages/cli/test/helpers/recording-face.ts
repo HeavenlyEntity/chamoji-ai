@@ -1,4 +1,4 @@
-import type {Face, StepOutcome} from '../../src/face.js';
+import type {Face, StepOutcome} from '../../src/ui/face.js';
 
 export type FaceCall =
 	| ['step', string]

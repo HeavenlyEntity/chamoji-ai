@@ -1,5 +1,5 @@
 import {expect, test} from 'vitest';
-import {stripControl, stripControlLines} from '../src/text.js';
+import {stripControl, stripControlLines} from '../src/ui/text.js';
 
 // Built from code points, so that no invisible character sits in this source.
 const char = (code: number) => String.fromCharCode(code);

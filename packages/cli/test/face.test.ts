@@ -1,6 +1,6 @@
 import {tmpdir} from 'node:os';
 import {expect, test, vi} from 'vitest';
-import {ASCII_FACES, FACES} from '../src/faces.js';
+import {ASCII_FACES, FACES} from '../src/ui/faces.js';
 import {
 	createFace,
 	formatElapsed,
@@ -9,7 +9,7 @@ import {
 	runStep,
 	type FaceOptions,
 	type Step,
-} from '../src/face.js';
+} from '../src/ui/face.js';
 import {recordingFace} from './helpers/recording-face.js';
 
 const CLEAR = '\u001B[2K';

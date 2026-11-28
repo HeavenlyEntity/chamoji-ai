@@ -16,7 +16,7 @@ import {
 	type PublishTarget,
 } from '@chamoji/core';
 import semver from 'semver';
-import {stripControlLines} from '../text.js';
+import {stripControlLines} from '../ui/text.js';
 import {ghIn, NO_RELEASE_NEEDED, type CommandContext} from './context.js';
 import {
 	dryRunLine,

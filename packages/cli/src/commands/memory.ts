@@ -29,10 +29,10 @@ import {
 	runStep,
 	type Step,
 	type StepOutcome,
-} from '../face.js';
+} from '../ui/face.js';
 import type {MemoryReranker} from '../ai/rerank.js';
 import type {Io} from '../run.js';
-import {stripControl} from '../text.js';
+import {stripControl} from '../ui/text.js';
 import {
 	cardLines,
 	readStateFor,
@@ -40,7 +40,7 @@ import {
 	unavailable,
 	warnUnavailable,
 	withLines,
-} from '../line-states.js';
+} from '../ui/line-states.js';
 
 /** Same code run.ts uses for a command that was used wrongly. */
 const USAGE_ERROR = 2;

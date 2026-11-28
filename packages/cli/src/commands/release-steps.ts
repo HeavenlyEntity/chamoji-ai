@@ -23,9 +23,9 @@ import {
 } from '@chamoji/core';
 import {writeFile} from 'node:fs/promises';
 import path from 'node:path';
-import {gitStep, NO_FACE, runStep} from '../face.js';
+import {gitStep, NO_FACE, runStep} from '../ui/face.js';
 import {relabel, SYNC_LABEL, syncOutcome, syncSummary} from './memory.js';
-import {stripControlLines} from '../text.js';
+import {stripControlLines} from '../ui/text.js';
 import {ghIn, type CommandContext} from './context.js';
 import {
 	dryRunLine,

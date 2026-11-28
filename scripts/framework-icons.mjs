@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Generates packages/cli/src/framework-icons.ts: each framework's brand mark
+// Generates packages/cli/src/ui/framework-icons.ts: each framework's brand mark
 // as an 8x4 block of quadrant characters, plus its brand colour. The marks
 // come from the simple-icons (CC0) and @phosphor-icons/core (MIT) dev
 // dependencies, so the SVGs are never committed and the CLI never reads one.
@@ -24,7 +24,7 @@ import {createCanvas, Path2D} from '@napi-rs/canvas';
 import {boxAverage, toQuadrantLines} from './lib/quadrants.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
-const outPath = path.join(root, 'packages/cli/src/framework-icons.ts');
+const outPath = path.join(root, 'packages/cli/src/ui/framework-icons.ts');
 const require = createRequire(path.join(root, 'package.json'));
 const simpleIcons = require('simple-icons');
 const phosphorRoot = path.join(root, 'node_modules/@phosphor-icons/core');

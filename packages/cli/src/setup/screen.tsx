@@ -7,11 +7,11 @@ import {
 } from '@chamoji/core';
 import {Box, render, Text, useInput} from 'ink';
 import {useEffect, useRef, useState} from 'react';
-import type {ComposeStreams} from '../composer.js';
-import {shouldAnimate, shouldDrawIcons} from '../face-settings.js';
-import {ASCII_FACES, FACES, IDLE_LOOP, useAscii} from '../faces.js';
-import {detectTheme, paintFoil, queryBackground, type Rgb} from '../foil.js';
-import {stripControlLines} from '../text.js';
+import type {ComposeStreams} from '../ui/composer.js';
+import {shouldAnimate, shouldDrawIcons} from '../ui/face-settings.js';
+import {ASCII_FACES, FACES, IDLE_LOOP, useAscii} from '../ui/faces.js';
+import {detectTheme, paintFoil, queryBackground, type Rgb} from '../ui/foil.js';
+import {stripControlLines} from '../ui/text.js';
 import type {Terminal} from '../tty.js';
 import {colorsFor, frameworksOf} from './frameworks.js';
 import {PreviewPane, type Loaded} from './preview-pane.js';

@@ -23,7 +23,7 @@ import {redact, withoutTrailers} from '../ai/jev-classifier.js';
 import {isRecord} from '../records.js';
 import type {MemoryReranker} from '../ai/rerank.js';
 import type {Io} from '../run.js';
-import {stripControl, stripControlLines} from '../text.js';
+import {stripControl, stripControlLines} from '../ui/text.js';
 import {MAX_WHY, cleanReason} from './why-draft.js';
 import {
 	cluesWithLines,
@@ -32,7 +32,7 @@ import {
 	replyLines,
 	unavailable,
 	withLines,
-} from '../line-states.js';
+} from '../ui/line-states.js';
 import {findWorkstream, readWhy} from '../commands/why.js';
 
 /**

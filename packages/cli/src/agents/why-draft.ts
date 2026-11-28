@@ -1,5 +1,5 @@
 import {judgeWhy, type PendingWhy, type WhyDraft} from '@chamoji/core';
-import {stripControl} from '../text.js';
+import {stripControl} from '../ui/text.js';
 
 /** The longest reason, on write and on read. */
 export const MAX_WHY = 500;

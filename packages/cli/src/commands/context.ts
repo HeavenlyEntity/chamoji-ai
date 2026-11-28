@@ -1,6 +1,6 @@
 import {execFile} from 'node:child_process';
 import type {CommitClassifier} from '@chamoji/core';
-import type {Face, Step} from '../face.js';
+import type {Face, Step} from '../ui/face.js';
 import type {jevFace} from '../ai/jev-classifier.js';
 import type {GhRunner, Io} from '../run.js';
 

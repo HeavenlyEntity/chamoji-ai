@@ -11,7 +11,7 @@ import {
 	queryBackground,
 	themeFromEnv,
 	type Rgb,
-} from '../src/foil.js';
+} from '../src/ui/foil.js';
 
 const ESC = '\u001B';
 const BEL = '\u0007';

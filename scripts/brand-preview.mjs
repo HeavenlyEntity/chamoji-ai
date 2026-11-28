@@ -54,7 +54,7 @@ async function build() {
 // The generated icon strings, as the CLI will draw them. The file is
 // TypeScript, so it's transpiled and imported from a data URL.
 async function printIcons() {
-	const file = path.join(root, 'packages/cli/src/framework-icons.ts');
+	const file = path.join(root, 'packages/cli/src/ui/framework-icons.ts');
 	const {outputText} = ts.transpileModule(await readFile(file, 'utf8'), {
 		compilerOptions: {
 			module: ts.ModuleKind.ESNext,

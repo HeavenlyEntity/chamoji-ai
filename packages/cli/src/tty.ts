@@ -1,7 +1,7 @@
 import {closeSync, openSync} from 'node:fs';
 import process from 'node:process';
 import tty from 'node:tty';
-import type {ComposeStreams} from './composer.js';
+import type {ComposeStreams} from './ui/composer.js';
 
 export type Terminal = ComposeStreams & {close(): void};
 

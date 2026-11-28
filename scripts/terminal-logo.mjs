@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Generates packages/cli/src/logo-frames.ts: the terminal wordmark as
+// Generates packages/cli/src/ui/logo-frames.ts: the terminal wordmark as
 // quadrant-block text, one frame per face. The letters are Marow Block, so
 // the font file is read from docs/brand/fonts (it isn't in git). Only the
 // generated strings are committed.
@@ -18,7 +18,7 @@ import {boxAverage, toQuadrantLines} from './lib/quadrants.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const fontPath = path.join(root, 'docs/brand/fonts/MarowBlock-Regular.ttf');
-const outPath = path.join(root, 'packages/cli/src/logo-frames.ts');
+const outPath = path.join(root, 'packages/cli/src/ui/logo-frames.ts');
 
 if (!existsSync(fontPath)) {
 	console.error(

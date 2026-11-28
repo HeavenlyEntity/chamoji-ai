@@ -18,7 +18,7 @@ import {
 	realWhyChecker,
 	type AiSettings,
 } from '../ai/ai.js';
-import {compose, type ComposerProps} from '../composer.js';
+import {compose, type ComposerProps} from '../ui/composer.js';
 import type {ComposerTerminal} from '../run.js';
 import {draftFromSession} from '../agents/session-why.js';
 import {openTerminal} from '../tty.js';

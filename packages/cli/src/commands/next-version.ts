@@ -1,5 +1,5 @@
 import {buildChangelog, loadConfig} from '@chamoji/core';
-import {runStep} from '../face.js';
+import {runStep} from '../ui/face.js';
 import {NO_RELEASE_NEEDED, type CommandContext} from './context.js';
 import {planned} from './release-steps.js';
 import {

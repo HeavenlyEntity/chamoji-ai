@@ -1,5 +1,5 @@
 import {expect, test} from 'vitest';
-import {hasFace, shouldAnimate, shouldDrawIcons} from '../src/face-settings.js';
+import {hasFace, shouldAnimate, shouldDrawIcons} from '../src/ui/face-settings.js';
 
 const tty = {env: {}, stderrIsTTY: true, argv: ['memory', 'sync']};
 

@@ -5,7 +5,7 @@ import {
 	LOGO_WIDTH,
 	O_COLUMNS,
 	type LogoFace,
-} from '../src/logo-frames.js';
+} from '../src/ui/logo-frames.js';
 
 const faces = Object.keys(LOGO_FRAMES) as LogoFace[];
 const allowed = new Set(' ▗▖▄▝▐▞▟▘▚▌▙▀▜▛█');
