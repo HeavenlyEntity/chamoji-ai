@@ -20,9 +20,9 @@ import {
 } from '../ai.js';
 import {compose, type ComposerProps} from '../composer.js';
 import type {ComposerTerminal} from '../run.js';
-import {draftFromSession} from '../session-why.js';
+import {draftFromSession} from '../agents/session-why.js';
 import {openTerminal} from '../tty.js';
-import {draftFrom} from '../why-draft.js';
+import {draftFrom} from '../agents/why-draft.js';
 import type {CommandContext} from './context.js';
 
 export const realTerminal = (): ComposerTerminal | null => {

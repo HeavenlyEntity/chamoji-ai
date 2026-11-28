@@ -7,7 +7,7 @@ import {
 	gitOutput,
 	type FixtureRepo,
 } from '../../core/test/helpers/fixture-repo.js';
-import {draftFrom} from '../src/why-draft.js';
+import {draftFrom} from '../src/agents/why-draft.js';
 
 const repos: FixtureRepo[] = [];
 afterEach(async () => {

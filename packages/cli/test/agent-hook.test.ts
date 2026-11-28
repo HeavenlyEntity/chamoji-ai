@@ -28,9 +28,9 @@ import {
 	isGitCommit,
 	judgeCommit,
 	runAgentHook,
-} from '../src/agent-hook.js';
-import {NUDGE_LIMIT, type NudgeOptions} from '../src/resolve-nudge.js';
-import {BRIEF_LIMIT, startWarmUp} from '../src/session-brief.js';
+} from '../src/agents/agent-hook.js';
+import {NUDGE_LIMIT, type NudgeOptions} from '../src/agents/resolve-nudge.js';
+import {BRIEF_LIMIT, startWarmUp} from '../src/agents/session-brief.js';
 
 const cliJs = fileURLToPath(new URL('../dist/cli.js', import.meta.url));
 

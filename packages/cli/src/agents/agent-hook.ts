@@ -1,7 +1,7 @@
 import {judgeWhy, parseCommit, readIntent} from '@chamoji/core';
-import {isRecord, own} from './records.js';
+import {isRecord, own} from '../records.js';
 import {resolveNudge, type NudgeOptions} from './resolve-nudge.js';
-import type {Io} from './run.js';
+import type {Io} from '../run.js';
 import {sessionBrief, type SessionBriefOptions} from './session-brief.js';
 
 /** Said to the agent when it commits with no card. */
