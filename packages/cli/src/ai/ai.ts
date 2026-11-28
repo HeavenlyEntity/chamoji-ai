@@ -1,14 +1,14 @@
 import {openJudgmentCache, runGit, type CommitClassifier} from '@chamoji/core';
 import {TypeSafeClient} from '@typesafe-ai/sdk';
 import {createCommitAdvisor, type AdvisorClient} from './advisor.js';
-import {MISSING_KEY, readTypesafeKey} from './env.js';
+import {MISSING_KEY, readTypesafeKey} from '../env.js';
 import {
 	createJevClassifier,
 	JUDGMENT_VERSION,
 	type JevClassifierOptions,
 } from './jev-classifier.js';
 import {jevReranker, type MemoryReranker, type RerankClient} from './rerank.js';
-import type {Io} from './run.js';
+import type {Io} from '../run.js';
 import {createWhyChecker, type WhyChecker} from './why-check.js';
 
 export type AiSettings = {

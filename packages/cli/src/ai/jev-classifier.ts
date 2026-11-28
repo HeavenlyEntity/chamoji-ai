@@ -4,7 +4,7 @@ import {
 	type JudgmentCache,
 	type ParsedCommit,
 } from '@chamoji/core';
-import {runStep, type Face, type Step} from './face.js';
+import {runStep, type Face, type Step} from '../face.js';
 
 /**
  * Names the question and options below. Change it whenever they change, so

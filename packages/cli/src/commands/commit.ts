@@ -2,7 +2,7 @@ import {mkdtemp, rm, writeFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {clearPendingWhy, loadComposeConfig, runGit} from '@chamoji/core';
-import {readAiSettings} from '../ai.js';
+import {readAiSettings} from '../ai/ai.js';
 import {composeImpact} from '../impact.js';
 import {PREFLIGHT_FAILED, type CommandContext} from './context.js';
 import {

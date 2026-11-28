@@ -1,7 +1,7 @@
 import {DEFAULT_COMPOSE_CONFIG, type ComposeConfig} from '@chamoji/core';
 import {render} from 'ink-testing-library';
 import {afterEach, expect, test, vi} from 'vitest';
-import type {Advice} from '../src/advisor.js';
+import type {Advice} from '../src/ai/advisor.js';
 import {Composer} from '../src/composer.js';
 
 const ENTER = '\r';

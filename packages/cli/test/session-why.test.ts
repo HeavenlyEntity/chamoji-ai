@@ -2,7 +2,7 @@ import {mkdir, mkdtemp, rm, utimes, writeFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {afterEach, expect, test} from 'vitest';
-import type {AdvisorClient} from '../src/advisor.js';
+import type {AdvisorClient} from '../src/ai/advisor.js';
 import {
 	draftFromSession,
 	looksSecret,

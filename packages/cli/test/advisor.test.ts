@@ -5,7 +5,7 @@ import {
 	createCommitAdvisor,
 	HINT_THRESHOLD,
 	type AdvisorClient,
-} from '../src/advisor.js';
+} from '../src/ai/advisor.js';
 
 type Request = Parameters<AdvisorClient['systemOne']>[0];
 

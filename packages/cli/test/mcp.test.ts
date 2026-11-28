@@ -28,7 +28,7 @@ import {
 	type FixtureRepo,
 } from '../../core/test/helpers/fixture-repo.js';
 import {MISSING_KEY} from '../src/env.js';
-import {redact} from '../src/jev-classifier.js';
+import {redact} from '../src/ai/jev-classifier.js';
 import {
 	createTools,
 	handleMessage,
@@ -48,9 +48,9 @@ vi.mock('@chamoji/core', async importOriginal => {
 });
 
 // The real redact, wrapped so a test can see how much text it was given.
-vi.mock('../src/jev-classifier.js', async importOriginal => {
+vi.mock('../src/ai/jev-classifier.js', async importOriginal => {
 	const original =
-		await importOriginal<typeof import('../src/jev-classifier.js')>();
+		await importOriginal<typeof import('../src/ai/jev-classifier.js')>();
 	return {...original, redact: vi.fn(original.redact)};
 });
 
