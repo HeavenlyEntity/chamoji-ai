@@ -31,7 +31,7 @@ import {
 	templatedSuiteApp,
 } from '../../core/test/helpers/setup-fixtures.js';
 import {has} from './helpers/release-publish.js';
-import {readHookState} from '../src/hook.js';
+import {readHookState} from '../src/system/hook.js';
 import {run, type GhRunner, type Io} from '../src/run.js';
 import {runSetupScreen} from '../src/setup/screen.js';
 

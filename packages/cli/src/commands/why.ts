@@ -27,7 +27,7 @@ import {
 	type WhyReason,
 } from '@chamoji/core';
 import {NO_FACE, runStep} from '../ui/face.js';
-import {MISSING_KEY} from '../env.js';
+import {MISSING_KEY} from '../system/env.js';
 import type {Io} from '../run.js';
 import {stripControl} from '../ui/text.js';
 import {withTimeout} from '../ai/advisor.js';

@@ -1,7 +1,7 @@
 import {openJudgmentCache, runGit, type CommitClassifier} from '@chamoji/core';
 import {TypeSafeClient} from '@typesafe-ai/sdk';
 import {createCommitAdvisor, type AdvisorClient} from './advisor.js';
-import {MISSING_KEY, readTypesafeKey} from '../env.js';
+import {MISSING_KEY, readTypesafeKey} from '../system/env.js';
 import {
 	createJevClassifier,
 	JUDGMENT_VERSION,

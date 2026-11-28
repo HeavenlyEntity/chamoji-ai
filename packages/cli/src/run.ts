@@ -34,7 +34,7 @@ import {runMcp} from './agents/mcp.js';
 import {runMemory} from './commands/memory.js';
 import type {MemoryReranker} from './ai/rerank.js';
 import {stripControlLines} from './ui/text.js';
-import type {UpdateCheck} from './update-check.js';
+import type {UpdateCheck} from './system/update-check.js';
 import {startWarmUp} from './agents/session-brief.js';
 import {oneLineLogo, playWelcome, SHORT_HELP, TAGLINE} from './ui/welcome.js';
 import {runWhy} from './commands/why.js';

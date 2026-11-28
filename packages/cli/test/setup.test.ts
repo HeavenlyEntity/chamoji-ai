@@ -31,7 +31,7 @@ import {
 	publishableLibraries,
 	singlePackage,
 } from '../../core/test/helpers/setup-fixtures.js';
-import {hookPath, readHookState} from '../src/hook.js';
+import {hookPath, readHookState} from '../src/system/hook.js';
 import {run, type GhRunner, type Io} from '../src/run.js';
 import {asksReleases} from '../src/setup/steps.js';
 import {checkSquashMerge, type SetupScreenProps} from '../src/setup/setup.js';

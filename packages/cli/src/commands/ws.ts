@@ -16,7 +16,7 @@ import {
 	type WorkstreamStatus,
 } from '@chamoji/core';
 import {NO_FACE, runStep} from '../ui/face.js';
-import {readHookState} from '../hook.js';
+import {readHookState} from '../system/hook.js';
 import type {Io} from '../run.js';
 import {stripControl} from '../ui/text.js';
 

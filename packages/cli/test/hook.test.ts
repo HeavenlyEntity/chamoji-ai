@@ -19,7 +19,7 @@ import {
 	installHook,
 	readHookState,
 	uninstallHook,
-} from '../src/hook.js';
+} from '../src/system/hook.js';
 import {run} from '../src/run.js';
 
 let repo: FixtureRepo | undefined;
